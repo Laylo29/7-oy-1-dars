@@ -208,3 +208,16 @@
 // }
 
 
+// //11-misol
+// let son:number | undefined | null = Number(prompt("ixtiyoriy son kiriting"))
+
+// const qoldiq = son % 2; 
+// if(son % 2 == 0){
+//     console.log("bu sonning qoldig'i mavjud emas");
+// }
+// else if (qoldiq % 2 === 0) {
+//   console.log(`Qoldiq ${qoldiq} — juft`);
+// }
+// else {
+//   console.log(`Qoldiq ${qoldiq} — toq`);
+// }
